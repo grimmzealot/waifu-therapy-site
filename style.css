@@ -1,0 +1,138 @@
+/*RESET: Clears default browser margins so we start fresh */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* BASE THEME: Deep dark background, light text */
+body {
+    background-color: #0f0f13; /* Very dark gray/black */
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/*HEADER: The top navigation bar */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #1a1a24;
+    border-bottom: 2px solid #ff2a6d; /* Neon pink accent */
+}
+
+header h1 {
+    color: #ff2a6d;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav a {
+    color: #e0e0e0;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #05d9e8; /* Cyan accent on hover */
+}
+
+/* HERO SECTION: The big promotional banner */
+#hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(180deg, #1a1a24 0%, #0f0f13 100%);
+}
+
+#hero h2 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    color: #a0a0a0;
+    margin-bottom: 40px;
+}
+
+/* BUTTONS: Call to Action styling */
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 10px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn.primary {
+    background-color: #ff2a6d;
+    color: #fff;
+    box-shadow: 0 0 15px rgba(255, 42, 109, 0.4);
+}
+
+.btn.secondary {
+    background-color: transparent;
+    color: #05d9e8;
+    border: 2px solid #05d9e8;
+}
+
+.btn:hover {
+    transform: translateY(-3px); /* Moves button up slightly */
+    box-shadow: 0 8px 20px rgba(255, 42, 109, 0.6); /* Intensifies the glow */
+}
+
+/*GALLERY GRID: Using CSS Grid to perfectly space the cards */
+#gallery {
+    padding: 50px;
+    text-align: center;
+}
+
+#gallery h3 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: #ffffff;
+}
+
+.card-grid {
+    display: grid;
+    /* This automatically scales the number of columns based on screen size */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.placeholder-card {
+    background-color: #1a1a24;
+    height: 400px; /* Rough height of a trading card */
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #333;
+    font-size: 1.5rem;
+    color: #555;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.placeholder-card:hover {
+    transform: scale(1.05); /* Zooms the card in slightly */
+    border-color: #ff2a6d;
+}
+
+/*FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #1a1a24;
+    color: #666;
+    margin-top: 50px;
+}
